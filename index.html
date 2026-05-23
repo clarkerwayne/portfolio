@@ -1,0 +1,308 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+				<title>Clark | Portfolio</title>
+
+				<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+					<style>
+						*{
+						margin:0;
+						padding:0;
+						box-sizing:border-box;
+						font-family:'Outfit',sans-serif;
+						}
+
+						body{
+						background:#0b0b0b;
+						color:#fff;
+						display:flex;
+						}
+
+						/* SIDEBAR */
+						.sidebar{
+						width:260px;
+						height:100vh;
+						background:#000;
+						padding:30px;
+						position:fixed;
+						display:flex;
+						flex-direction:column;
+						gap:20px;
+						border-right:2px solid #5a0b1a;
+						}
+
+						.sidebar h2{
+						color:#b11226;
+						letter-spacing:3px;
+						}
+
+						.sidebar a{
+						color:#ccc;
+						text-decoration:none;
+						padding:8px;
+						}
+
+						.sidebar a:hover{
+						color:#b11226;
+						}
+
+						.sidebar-buttons{
+						margin-top:auto;
+						display:flex;
+						flex-direction:column;
+						gap:10px;
+						}
+
+						.btn-red{
+						background:#b11226;
+						color:white;
+						text-align:center;
+						padding:10px;
+						border-radius:8px;
+						text-decoration:none;
+						}
+
+						.btn-outline{
+						border:1px solid #b11226;
+						color:#b11226;
+						text-align:center;
+						padding:10px;
+						border-radius:8px;
+						text-decoration:none;
+						}
+
+						/* MAIN */
+						.main{
+						margin-left:260px;
+						width:100%;
+						}
+
+						/* HERO */
+						.hero{
+						display:flex;
+						justify-content:space-between;
+						align-items:center;
+						padding:80px;
+						}
+
+						.hero-text h1{
+						font-size:3rem;
+						}
+
+						.hero-text span{
+						color:#b11226;
+						}
+
+						.hero-image img{
+						width:320px;
+						border-radius:20px;
+						border:3px solid #b11226;
+						}
+
+						/* SECTIONS */
+						.section{
+						padding:60px 80px;
+						}
+
+						h2{
+						color:#b11226;
+						margin-bottom:20px;
+						}
+
+						.card{
+						background:#111;
+						padding:20px;
+						border-left:4px solid #b11226;
+						}
+
+						.grid{
+						display:grid;
+						grid-template-columns:repeat(3,1fr);
+						gap:20px;
+						}
+
+						.box{
+						background:#111;
+						padding:20px;
+						border-radius:10px;
+						border:1px solid #222;
+						}
+
+						/* CONTACT */
+						.contact a{
+						color:#fff;
+						text-decoration:none;
+						padding:10px 15px;
+						border:1px solid #b11226;
+						border-radius:8px;
+						margin-right:10px;
+						}
+
+						.contact a:hover{
+						background:#b11226;
+						}
+
+						/* RESPONSIVE */
+						@media(max-width:768px){
+						body{
+						flex-direction:column;
+						}
+
+						.sidebar{
+						width:100%;
+						height:auto;
+						position:relative;
+						}
+
+						.main{
+						margin-left:0;
+						}
+
+						.hero{
+						flex-direction:column;
+						text-align:center;
+						gap:20px;
+						}
+
+						.grid{
+						grid-template-columns:1fr;
+						}
+						}
+					</style>
+				</head>
+
+	<body>
+
+		<!-- SIDEBAR -->
+		<div class="sidebar">
+
+			<h2>CLARK</h2>
+
+			<a href="#about">About</a>
+			<a href="#skills">Skills</a>
+			<a href="#goals">Goals</a>
+			<a href="#contact">Contact</a>
+
+			<div class="sidebar-buttons">
+
+				<a href="#contact" class="btn-red">Hire Me</a>
+				<a href="#skills" class="btn-outline">View Work</a>
+
+			</div>
+
+		</div>
+
+		<!-- MAIN -->
+		<div class="main">
+
+			<!-- HERO -->
+			<section class="hero">
+
+				<div class="hero-text">
+					<h1>
+						Hello, I'm <span>Clark</span>
+					</h1>
+					<p>IT Student | Aspiring Full-Stack Developer</p>
+				</div>
+
+				<div class="hero-image">
+					<img src="https://scontent.fceb2-2.fna.fbcdn.net/v/t39.30808-6/702669336_993553399836664_8854582511468490040_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeHn0bZOQQli4cNAxDkRjqm_7wFxgy2IEFzvAXGDLYgQXLYeem5Jl-EOj4iUGxiHrgft_7_9me5UeajeAVp5Aaqe&_nc_ohc=FjhTfMaczW8Q7kNvwFWcXFG&_nc_oc=AdrEc-5a8hbEJ9MWiEOO8OY-UVwDefDfrJqPubrPwRJwuwx7-LiVcesh_X0DQuxwzglPyk7wd571ER3kU0jU9KU-&_nc_zt=23&_nc_ht=scontent.fceb2-2.fna&_nc_gid=r3fmGaUUf4JYzbwOthBZWg&_nc_ss=7b2a8&oh=00_Af6FfmFdMOfs2P9ERhoOXWSDcoAr9wwIm7byP2PR_BdKKA&oe=6A1622EF">
+        </div>
+
+			</section>
+
+			<!-- ABOUT -->
+			<section id="about" class="section">
+
+				<h2>About Me</h2>
+
+				<div class="card">
+					<p>
+						I am Clark, an Information Technology student who carries himself with discipline, respect, and a strong commitment to continuous self-improvement.
+						I approach learning with patience and consistency, especially in the field of web development and software engineering.
+					</p>
+
+					<p>
+						My passion for technology is rooted in understanding how digital systems work and how they can be used to create practical and meaningful solutions.
+					</p>
+
+					<p>
+						I value professionalism, humility, and growth—not only in technical skills but also in character and work ethic.
+					</p>
+				</div>
+
+			</section>
+
+			<!-- SKILLS -->
+			<section id="skills" class="section">
+
+				<h2>Skills</h2>
+
+				<div class="grid">
+
+					<div class="box">
+						<h3>Frontend</h3>
+						<p>HTML, CSS, JavaScript</p>
+					</div>
+
+					<div class="box">
+						<h3>Backend</h3>
+						<p>C#, .NET Basics</p>
+					</div>
+
+					<div class="box">
+						<h3>Tools</h3>
+						<p>VS Code, GitHub</p>
+					</div>
+
+				</div>
+
+			</section>
+
+			<!-- GOALS -->
+			<section id="goals" class="section">
+
+				<h2>Goals</h2>
+
+				<div class="card">
+
+					<p>
+						My goal is to become a dependable and highly skilled full-stack developer who produces work with quality, precision, and integrity.
+					</p>
+
+					<p>
+						I aim to continuously improve my knowledge in modern web technologies and build systems that are both efficient and meaningful to users.
+					</p>
+
+					<p>
+						In the long term, I strive to establish a professional career in the IT industry, grounded in discipline, excellence, and continuous growth.
+					</p>
+
+				</div>
+
+			</section>
+
+			<!-- CONTACT -->
+			<section id="contact" class="section">
+
+				<h2>Contact</h2>
+
+				<div class="contact">
+
+					<p style="margin-bottom:15px;">📞 09162268668</p>
+
+					<a href="https://github.com/clarkerwayne" target="_blank">GitHub</a>
+
+					<a href="https://www.facebook.com/clark.lood.2024" target="_blank">Facebook</a>
+
+				</div>
+
+			</section>
+
+		</div>
+
+	</body>
+</html>

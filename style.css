@@ -1,0 +1,183 @@
+﻿*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Outfit',sans-serif;
+}
+
+body{
+    background:#0b0b0b;
+    color:#fff;
+    display:flex;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#000;
+    padding:30px;
+    position:fixed;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    border-right:2px solid #5a0b1a;
+}
+
+.sidebar h2{
+    color:#b11226;
+    letter-spacing:3px;
+}
+
+.sidebar a{
+    color:#ccc;
+    text-decoration:none;
+    padding:8px;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    color:#b11226;
+}
+
+/* BUTTONS DIFFERENT PLACEMENT */
+
+.sidebar-buttons{
+    margin-top:auto;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.btn-red{
+    background:#b11226;
+    color:white;
+    text-align:center;
+    padding:10px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+.btn-outline{
+    border:1px solid #b11226;
+    color:#b11226;
+    text-align:center;
+    padding:10px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+/* MAIN */
+
+.main{
+    margin-left:260px;
+    width:100%;
+}
+
+/* HERO */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px;
+}
+
+.hero-text h1{
+    font-size:3rem;
+}
+
+.hero-text span{
+    color:#b11226;
+}
+
+.hero-image img{
+    width:320px;
+    border-radius:20px;
+    border:3px solid #b11226;
+}
+
+/* SECTIONS */
+
+.section{
+    padding:60px 80px;
+}
+
+h2{
+    color:#b11226;
+    margin-bottom:20px;
+}
+
+/* CARDS */
+
+.card{
+    background:#111;
+    padding:20px;
+    border-left:4px solid #b11226;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.box{
+    background:#111;
+    padding:20px;
+    border-radius:10px;
+    border:1px solid #222;
+}
+
+/* CONTACT */
+
+.contact{
+    display:flex;
+    gap:20px;
+}
+
+.contact a{
+    color:#fff;
+    text-decoration:none;
+    padding:10px 15px;
+    border:1px solid #b11226;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    background:#b11226;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    body{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        height:auto;
+        position:relative;
+        flex-direction:row;
+        flex-wrap:wrap;
+    }
+
+    .main{
+        margin-left:0;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        gap:20px;
+    }
+
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+}
